@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: 'Poppins', 'Helvetica Neue', 'Arial', sans-serif; 
+  font-weight: 400; /* Regular weight for body text */
+  background-color: #d8e0ea; 
+  min-height: 100vh;
+  margin: 0; 
+  -webkit-font-smoothing: antialiased; 
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#bionote-root {
+  min-height: 100vh; 
+}
+
+h1, h2, h3, h4, h5, h6, .MuiTypography-root.MuiTypography-h5 {
+  font-family: 'serif', Lora;
+  font-weight: 800; /* Bold weight for impact */
+  margin: 0; 
+}
+h1, h2, h3, h4, h5, h6, .MuiTypography-root.MuiTypography-h6 {
+  font-family: 'serif', Lora;
+  font-weight: 500; /* Bold weight for impact */
+  margin: 0; 
+}
+
+a {
+  color: #1976d2;
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+
+a:hover {
+  color: #1565c0;
+  text-decoration: underline;
+}
+
+/* You can also target specific components if needed, like the main portfolio title */
+/* For example, if your portfolio title uses an h5 variant */
+.MuiTypography-root.MuiTypography-h5 {
+    font-weight: 500; /* Lighter Lora weight for the header title */
+    letter-spacing: 1px;
+   
+}
